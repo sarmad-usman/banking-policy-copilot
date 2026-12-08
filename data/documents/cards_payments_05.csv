@@ -1,0 +1,5 @@
+source,category,version,effective_date,title,channel,availability,customer_action
+cards_payments_05.csv,Cards and Payments,1.0,2026-01-01,Payment Channels,Mobile app,24 hours subject to maintenance,Authenticate with registered device
+cards_payments_05.csv,Cards and Payments,1.0,2026-01-01,Payment Channels,ATM,Subject to ATM network availability,Use personal PIN
+cards_payments_05.csv,Cards and Payments,1.0,2026-01-01,Payment Channels,Branch,Published branch hours,Complete identity verification
+cards_payments_05.csv,Cards and Payments,1.0,2026-01-01,Payment Channels,Telephone banking,Published service hours,Pass security questions

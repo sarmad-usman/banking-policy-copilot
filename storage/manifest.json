@@ -1,0 +1,33 @@
+{
+  "hashes": {
+    "account_opening_01.md": "f544db1247bbeca71d47253f31ec262ec0d03e7553613b10166e03b3ba2f0469",
+    "account_opening_02.txt": "017d2f1c7bbbb5f07342e19d5b7d0fa28c9e10201d85e4368c5e734c582d1ee4",
+    "account_opening_03.docx": "812b7b4f3b28651fd87e84f19255e5aaa897bbaf8b9b0022875390e8cb2f3a83",
+    "account_opening_04.pdf": "0c9546f8b9702d9d3cf2ea2f78e5928221c6721ed5495d05cbb1e07b8812c7e1",
+    "account_opening_05.csv": "43f71366c68c3ad09f3fa0ab8233d6217d97cd83baf1dcf8f60b6c6f4da4558a",
+    "cards_payments_01.md": "9761c8127d67f03f525791db762e49453431c26f8acbf52007e88c9d564fc276",
+    "cards_payments_02.txt": "460b37956b90ac8d2675b837514c2f9d06eb164ae6608cf43d81432167015e79",
+    "cards_payments_03.docx": "cfb0b67d4411f2bf3dfb1b64c6f19140aacc4fe4bf5cea4e3b9eb464c9224606",
+    "cards_payments_04.pdf": "c1ff326d6db8de76c1425af4d1883210de730be0b8906336a24aa93942a26217",
+    "cards_payments_05.csv": "bc113111294ad20cc6c825b45e3cd653661691df8be3cd86854620c61835be96",
+    "complaints_fees_01.md": "02c8b3658e09d540d07c09866bb23f579fa82eb07c7aa8f2faea01f6be131a36",
+    "complaints_fees_02.txt": "6eab3870fb76e6a68af6e21c1acce792adc8a0b7f2d10faf333ff68b2d63a25e",
+    "complaints_fees_03.docx": "b74539f06334229e7339809d37ce7305e7f7165c6987f59e2146d6d8918ce900",
+    "complaints_fees_04.pdf": "86be98c4e774ad4824a737a0738a1e262d56563335538324e62df2df87d0a138",
+    "complaints_fees_05.csv": "6a214b45878ee21ef3a24ca582467179fb209d050dc0a77a6bc98a42a62724e5",
+    "digital_security_01.md": "6caf2467bdae901edcbf0f95f16344dba4e2c3e307f62656a98cf92b9e2919fe",
+    "digital_security_02.txt": "4cf2d4252f30c881c86db1c2d48e0d1f3a952b2f227e493ecd2cd9eec6fc9a00",
+    "digital_security_03.docx": "c063dd09eb4dd469d53bc0cbd4ecbcc606f14c9209a46892de2cfc31d412e151",
+    "digital_security_04.pdf": "338a204d621c0bcc3a812a212fbf07740a4d15260115fd62f962a4f7e9fefcbe",
+    "digital_security_05.csv": "c6fd57600478f7a14159fc3ca1b184e75bc6cd71addf205285b838cba56d5b82",
+    "loans_credit_01.md": "3dec43371e0925330c57236c865455dc07a6b21e64d6c2332a71530cf818f09e",
+    "loans_credit_02.txt": "daa96922a325751a6dcfb4c29d7d51f83962d7e0c6688f87d442224c65f514f5",
+    "loans_credit_03.docx": "c6dad1abcd21818a6a46e6fee309b26c13a919d54b305de1a8b3040bfb5b4d73",
+    "loans_credit_04.pdf": "688541b05d7ed564111eb1ee119d272f72c4de6324f4173d6457f29da79b9cf6",
+    "loans_credit_05.csv": "3aaa254859721c26664162f04eaa2fa52f5cf3a2d137e687f772016a2eddad50"
+  },
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunk_size": 600,
+  "chunk_overlap": 100,
+  "chunks": 42
+}

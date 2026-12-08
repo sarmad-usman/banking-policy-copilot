@@ -1,0 +1,9 @@
+Lost or Stolen Card
+===================
+Document title: Lost or Stolen Card
+Category: Cards and Payments
+Version: 1.0
+Effective date: 2026-01-01
+Source: Synthetic Banking Knowledge Base
+
+If a debit or credit card is lost or stolen, the customer should immediately freeze or block it through the official mobile application, telephone banking number printed on the bank website, or a branch. The customer should review recent transactions and report any unrecognised payment. Staff must verify identity before discussing account-specific information.

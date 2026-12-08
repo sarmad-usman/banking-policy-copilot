@@ -1,0 +1,6 @@
+source,category,version,effective_date,title,factor,review_detail
+loans_credit_05.csv,Loans and Credit,1.0,2026-01-01,Credit Review Factors,Income,Regularity and amount of verified income
+loans_credit_05.csv,Loans and Credit,1.0,2026-01-01,Credit Review Factors,Affordability,Existing repayments and living commitments
+loans_credit_05.csv,Loans and Credit,1.0,2026-01-01,Credit Review Factors,Credit history,Repayment conduct and outstanding obligations
+loans_credit_05.csv,Loans and Credit,1.0,2026-01-01,Credit Review Factors,Employment,Stability and evidence of employment or business
+loans_credit_05.csv,Loans and Credit,1.0,2026-01-01,Credit Review Factors,Documents,Completeness and consistency of submitted evidence

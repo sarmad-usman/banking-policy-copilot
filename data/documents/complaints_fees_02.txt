@@ -1,0 +1,9 @@
+Complaint Resolution Target
+===========================
+Document title: Complaint Resolution Target
+Category: Service and Complaints
+Version: 1.0
+Effective date: 2026-01-01
+Source: Synthetic Banking Knowledge Base
+
+The bank aims to provide a final response to a standard complaint within 15 business days. If investigation takes longer, the complaint team sends an update explaining the delay and the expected next step. Complex cases may require additional time. The target is not a guarantee of a particular outcome.

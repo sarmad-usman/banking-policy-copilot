@@ -1,0 +1,9 @@
+One-Time Password Safety
+========================
+Document title: One-Time Password Safety
+Category: Digital Banking Security
+Version: 1.0
+Effective date: 2026-01-01
+Source: Synthetic Banking Knowledge Base
+
+A one-time password (OTP) is a security code used to confirm selected transactions or sign-ins. Customers must enter it only in the official bank application or website they opened themselves. They must not read the OTP to callers or share it in messages. Bank staff do not need the customer's OTP to investigate a complaint.

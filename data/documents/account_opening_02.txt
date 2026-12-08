@@ -1,0 +1,9 @@
+Current Account Eligibility
+===========================
+Document title: Current Account Eligibility
+Category: Retail Accounts
+Version: 1.0
+Effective date: 2026-01-01
+Source: Synthetic Banking Knowledge Base
+
+A personal Current Account is available to residents aged 18 or above. Applicants submit a completed form, valid national identity document, proof of address and source-of-funds information when requested. Approval follows identity and risk checks. Account activation is confirmed by an official bank message. This synthetic policy does not promise same-day approval.

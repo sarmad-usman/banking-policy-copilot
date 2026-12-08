@@ -1,0 +1,5 @@
+source,category,version,effective_date,title,event,first_action,follow_up
+digital_security_05.csv,Digital Banking Security,1.0,2026-01-01,Security Response,Suspected account compromise,Contact bank through official channel,Change password after securing access
+digital_security_05.csv,Digital Banking Security,1.0,2026-01-01,Security Response,Lost phone,Report device loss and remove access,Re-register trusted device
+digital_security_05.csv,Digital Banking Security,1.0,2026-01-01,Security Response,Suspicious link,Do not open or enter credentials,Report message to fraud team
+digital_security_05.csv,Digital Banking Security,1.0,2026-01-01,Security Response,Unknown transaction,Freeze card or account channel if available,Raise a transaction dispute

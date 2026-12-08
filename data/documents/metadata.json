@@ -1,0 +1,351 @@
+[
+  {
+    "source": "account_opening_01.md",
+    "category": "account_opening",
+    "display_category": "Retail Accounts",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "account_opening_02.txt",
+    "category": "account_opening",
+    "display_category": "Retail Accounts",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "account_opening_03.docx",
+    "category": "account_opening",
+    "display_category": "Retail Accounts",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "account_opening_04.pdf",
+    "category": "account_opening",
+    "display_category": "Retail Accounts",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "account_opening_05.csv",
+    "category": "account_opening",
+    "display_category": "Retail Accounts",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "cards_payments_01.md",
+    "category": "cards_payments",
+    "display_category": "Cards and Payments",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "cards_payments_02.txt",
+    "category": "cards_payments",
+    "display_category": "Cards and Payments",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "cards_payments_03.docx",
+    "category": "cards_payments",
+    "display_category": "Cards and Payments",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "cards_payments_04.pdf",
+    "category": "cards_payments",
+    "display_category": "Cards and Payments",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "cards_payments_05.csv",
+    "category": "cards_payments",
+    "display_category": "Cards and Payments",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "loans_credit_01.md",
+    "category": "loans_credit",
+    "display_category": "Loans and Credit",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "loans_credit_02.txt",
+    "category": "loans_credit",
+    "display_category": "Loans and Credit",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "loans_credit_03.docx",
+    "category": "loans_credit",
+    "display_category": "Loans and Credit",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "loans_credit_04.pdf",
+    "category": "loans_credit",
+    "display_category": "Loans and Credit",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "loans_credit_05.csv",
+    "category": "loans_credit",
+    "display_category": "Loans and Credit",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "restricted_internal_synthetic"
+  },
+  {
+    "source": "digital_security_01.md",
+    "category": "digital_security",
+    "display_category": "Digital Banking Security",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "digital_security_02.txt",
+    "category": "digital_security",
+    "display_category": "Digital Banking Security",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "digital_security_03.docx",
+    "category": "digital_security",
+    "display_category": "Digital Banking Security",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "digital_security_04.pdf",
+    "category": "digital_security",
+    "display_category": "Digital Banking Security",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "digital_security_05.csv",
+    "category": "digital_security",
+    "display_category": "Digital Banking Security",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "complaints_fees_01.md",
+    "category": "complaints_fees",
+    "display_category": "Service and Complaints",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "complaints_fees_02.txt",
+    "category": "complaints_fees",
+    "display_category": "Service and Complaints",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "complaints_fees_03.docx",
+    "category": "complaints_fees",
+    "display_category": "Service and Complaints",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "complaints_fees_04.pdf",
+    "category": "complaints_fees",
+    "display_category": "Service and Complaints",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  },
+  {
+    "source": "complaints_fees_05.csv",
+    "category": "complaints_fees",
+    "display_category": "Service and Complaints",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "owner": "Banking Knowledge Team",
+    "allowed_roles": [
+      "customer",
+      "bank_staff",
+      "compliance"
+    ],
+    "classification": "internal_training_synthetic"
+  }
+]

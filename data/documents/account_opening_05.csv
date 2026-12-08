@@ -1,0 +1,6 @@
+source,category,version,effective_date,title,item,requirement,notes
+account_opening_05.csv,Retail Accounts,1.0,2026-01-01,Account Opening Checklist,Identity,Valid identity document,Must be readable and unexpired
+account_opening_05.csv,Retail Accounts,1.0,2026-01-01,Account Opening Checklist,Address,Current proof of address,Recent utility bill or accepted equivalent
+account_opening_05.csv,Retail Accounts,1.0,2026-01-01,Account Opening Checklist,Application,Completed account form,All mandatory fields completed
+account_opening_05.csv,Retail Accounts,1.0,2026-01-01,Account Opening Checklist,Compliance,Identity and risk review,Approval required before activation
+account_opening_05.csv,Retail Accounts,1.0,2026-01-01,Account Opening Checklist,Contact,Mobile number and email,Customer should keep details updated

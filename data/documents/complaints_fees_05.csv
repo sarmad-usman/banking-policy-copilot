@@ -1,0 +1,5 @@
+source,category,version,effective_date,title,service,target,notes
+complaints_fees_05.csv,Service and Complaints,1.0,2026-01-01,Service Targets,Complaint acknowledgement,2 business days,Case reference provided
+complaints_fees_05.csv,Service and Complaints,1.0,2026-01-01,Service Targets,Standard complaint final response,15 business days,Complex cases may take longer
+complaints_fees_05.csv,Service and Complaints,1.0,2026-01-01,Service Targets,Account statement digital,Available in mobile app,Subject to service availability
+complaints_fees_05.csv,Service and Complaints,1.0,2026-01-01,Service Targets,Other-bank ATM withdrawal,PKR 35 in sample schedule,Check current schedule before use

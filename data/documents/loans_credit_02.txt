@@ -1,0 +1,9 @@
+Loan Early Repayment
+====================
+Document title: Loan Early Repayment
+Category: Loans and Credit
+Version: 1.0
+Effective date: 2026-01-01
+Source: Synthetic Banking Knowledge Base
+
+A borrower may request early repayment of a personal loan by contacting the loan servicing team. The team provides a settlement figure valid until a stated date. Any applicable early-settlement charge must be shown in the signed loan agreement and the settlement quotation. Customers should not assume that an early repayment is fee-free.
